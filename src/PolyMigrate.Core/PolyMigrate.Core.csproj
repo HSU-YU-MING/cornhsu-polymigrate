@@ -20,7 +20,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="AngleSharp" Version="1.9.0" />
+    <PackageReference Include="AngleSharp" Version="1.11.0" />
     <PackageReference Include="Magick.NET-Q8-AnyCPU" Version="15.0.0" />
     <PackageReference Include="ReverseMarkdown" Version="6.3.0" />
     <PackageReference Include="YamlDotNet" Version="18.1.0" />
