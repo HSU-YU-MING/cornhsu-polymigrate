@@ -131,7 +131,7 @@ jobs:
       # `//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}`,而 OIDC 情境下
       # 該變數不存在 → npm 會拿「空 token」去驗證而不改走 OIDC,直接發布失敗
       # (actions/setup-node#1551)。預設 registry 本來就是 npmjs.org,不需要設。
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
 
