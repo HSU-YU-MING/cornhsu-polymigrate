@@ -4,6 +4,10 @@
 
 ## 未發佈
 
+- **相依**(none):AngleSharp 1.9.0 → 1.11.0、ReverseMarkdown 6.3.0 → 6.3.1(兩個都隨套件出貨,`THIRD-PARTY-NOTICES.md` 的版本跟著改,
+  授權與 copyright 行查過沒變);建置用的 SourceLink 11.0.100;測試的 Microsoft.NET.Test.Sdk 18.12.0、coverlet.collector 10.1.1;
+  CI 的 actions/setup-dotnet 6.1.0。合併 dependabot #56～#59、#61。Magick.NET(#60)刻意不升。
+
 - **發版流程**(none):GitHub Release 的內容改成在**推上 nuget.org 之前**就抽好,
   抽不到就直接擋下。原本抽取放在最後一步「Create GitHub Release」,抽不到會安靜退回
   一句 `See CHANGELOG.md.` —— 而那一步跑到的時候套件已經不可逆地發出去了,在那裡失敗
