@@ -2,7 +2,10 @@
 
 版本規則:preview 期間破壞性修改不另行公告;1.0 起新功能升 minor,修正升 patch。
 
-## 未發佈
+## 4.1.3 — 2026-12-18
+
+**工具的行為沒有變。** 隨套件出貨的 AngleSharp 與 ReverseMarkdown 升了版(授權與 copyright 行查過沒變),
+其餘是建置、測試、CI 用的相依,以及發版流程把 GitHub Release 的內容改成發佈前就抽好。
 
 - **相依**(none):AngleSharp 1.9.0 → 1.11.0、ReverseMarkdown 6.3.0 → 6.3.1(兩個都隨套件出貨,`THIRD-PARTY-NOTICES.md` 的版本跟著改,
   授權與 copyright 行查過沒變);建置用的 SourceLink 11.0.100;測試的 Microsoft.NET.Test.Sdk 18.12.0、coverlet.collector 10.1.1;
