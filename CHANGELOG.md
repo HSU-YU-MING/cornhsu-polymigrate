@@ -2,6 +2,12 @@
 
 版本規則:preview 期間破壞性修改不另行公告;1.0 起新功能升 minor,修正升 patch。
 
+## 4.1.4 — 2026-12-22
+
+**安全修正,工具的行為沒有變。** 隨套件出貨的 YamlDotNet 18.1.0 → 18.1.2,修
+[GHSA-r5w3-c3gf-w53h](https://github.com/advisories/GHSA-r5w3-c3gf-w53h)(高):特製的 YAML 會讓遞迴雜湊把堆疊用完、行程直接結束。
+PolyMigrate 用它讀網站設定檔,`verify` 也用它讀輸出檔的 frontmatter,所以讀到別人給的、或被改過的 YAML 時會碰到。授權與 copyright 行查過沒變。
+
 ## 4.1.3 — 2026-12-18
 
 **工具的行為沒有變。** 隨套件出貨的 AngleSharp 與 ReverseMarkdown 升了版(授權與 copyright 行查過沒變),
