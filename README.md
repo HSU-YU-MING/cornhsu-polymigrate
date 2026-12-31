@@ -268,7 +268,6 @@ Extract, Verify and GenerateThumbnails also have overloads that take a `Cancella
 | `tests/` | unit/integration tests + an offline fixture site with golden-file baselines |
 | `docs/contracts.md` | file-format contracts between pipeline phases |
 | `docs/hreflang_量測與決策.md` | why `hreflang` only ever *suggests* — the measurement behind that call |
-| `docs/搬遷工具_評估與規劃書.md` | the original design/planning doc (the `§X.Y` references throughout the source point here) |
 
 ## Development
 

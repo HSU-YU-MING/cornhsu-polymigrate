@@ -227,7 +227,6 @@ Extract、Verify、GenerateThumbnails 另有收 `CancellationToken` 的 overload
 | `tests/` | 單元/整合測試 + 離線 fixture 站與 golden 基準 |
 | `docs/contracts.md` | Phase 之間的檔案格式契約 |
 | `docs/hreflang_量測與決策.md` | 為什麼 `hreflang` 只「建議」配對——背後的量測與決策 |
-| `docs/搬遷工具_評估與規劃書.md` | 原始評估與規劃書(原始碼中滿地的 `§X.Y` 都指向這份) |
 
 ## 開發
 
