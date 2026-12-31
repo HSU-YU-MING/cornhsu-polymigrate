@@ -92,4 +92,4 @@ git diff tests/PolyMigrate.Core.Tests/PublicApi.approved.txt   # the diff is the
 - **Adding a site**: write a config (see [examples/ibps-austin.yaml](examples/ibps-austin.yaml),
   fully annotated). Site-specific knowledge belongs in the YAML, not in code.
 - Comments and design notes are in Traditional Chinese; public API names, README, and CLI `--help`
-  are in English. The `§X.Y` references point at [docs/搬遷工具_評估與規劃書.md](docs/搬遷工具_評估與規劃書.md).
+  are in English. The `§X.Y` references point at the maintainer's original planning doc, which is not in this repo.
